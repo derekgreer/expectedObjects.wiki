@@ -14,30 +14,30 @@ namespace MyProject.Specs
     {
       // setup 
       var actualCustomer = new Customer
-                                   {
-                                     FirstName = "Silence",
-                                     LastName = "Dogood",
-                                     Address = new Address
-                                                     {
-                                                       AddressLineOne = "The New-England Courant",
-                                                       AddressLineTwo = "3 Queen Street",
-                                                       City = "Boston",
-                                                       State = "MA",
-                                                       PostalCode = "02114"
-                                                     }                                            
-                                   };      
+      {
+        FirstName = "Silence",
+        LastName = "Dogood",
+        Address = new Address
+        {
+          AddressLineOne = "The New-England Courant",
+          AddressLineTwo = "3 Queen Street",
+          City = "Boston",
+          State = "MA",
+          PostalCode = "02114"
+        }                                            
+      };      
 
 
       var expectedCustomer = new
-                               {
-                                 FirstName = "Silence",                                
-                                 Address = new
-                                   {                                                       
-                                     City = "Boston",
-                                     State = "MA",
-                                     PostalCode = "02114"
-                                   }                                            
-                                 }.ToExpectedObject();
+      {
+        FirstName = "Silence",                                
+        Address = new
+        {                                                       
+          City = "Boston",
+          State = "MA",
+          PostalCode = "02114"
+        }                                            
+      }.ToExpectedObject();
 
 
       // observation
