@@ -54,3 +54,11 @@ namespace MyProject.Specs
   }
 }
 ```
+
+In the case that the objects are not equal, ExpectedObjects will throw an exception displaying a list of comparison issues:
+
+```C#
+```
+
+```
+```
