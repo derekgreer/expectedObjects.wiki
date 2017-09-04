@@ -11,20 +11,6 @@ namespace ExpectedObjectExamples.Specs
     public void ComparingEqualCustomers_ShouldBeEqual()
     {
       // establish context
-      var actualCustomer = new Customer
-      {
-        FirstName = "Silence",
-        LastName = "Dogood",
-        Address = new Address
-        {
-          AddressLineOne = "The New-England Courant",
-          AddressLineTwo = "3 Queen Street",
-          City = "Boston",
-          State = "MA",
-          PostalCode = "02114"
-        }                                            
-      };      
-
 
       var expectedCustomer = new Customer
       {
@@ -39,6 +25,20 @@ namespace ExpectedObjectExamples.Specs
           PostalCode = "02114"
         }                                            
       }.ToExpectedObject();
+
+      var actualCustomer = new Customer
+      {
+        FirstName = "Silence",
+        LastName = "Dogood",
+        Address = new Address
+        {
+          AddressLineOne = "The New-England Courant",
+          AddressLineTwo = "3 Queen Street",
+          City = "Boston",
+          State = "MA",
+          PostalCode = "02114"
+        }                                            
+      }; 
 
 
       // observation
