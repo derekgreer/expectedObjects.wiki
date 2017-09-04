@@ -3,7 +3,7 @@ The following example demonstrates using ExpectedObjects to perform strongly-typ
 ```C#
 using Xunit;
 
-namespace MyProject.Specs
+namespace ExpectedObjectExamples.Specs
 {
   public class CustomerSpecs
   {        
