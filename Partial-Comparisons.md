@@ -1,4 +1,4 @@
-The ability to compare two instances of the same type without encumbering production code with test-specific equality methods is often helpful when writing tests, but in some cases only a subset of the properties for a given object need to be verified.  ExpectedObjects facilitates this scenario by allowing comparisons against an anonymous object defining only a subset of the expected object graph.
+The ability to compare two instances of the same type without encumbering production code with test-specific equality methods is often helpful when writing tests, but in some cases only a subset of the properties for a given object need to be verified.  ExpectedObjects facilitates this scenario by allowing comparisons against an anonymous object which defines only a subset of the expected object graph through the `ShouldMatch` extension method. 
 
 The following example shows how a subset of the expected values for a Customer object may be verified:
 
@@ -40,7 +40,7 @@ namespace MyProject.Specs
 
 
       // observation
-      expectedCustomer.ShouldEqual(actualCustomer);
+      expectedCustomer.ShouldMatch(actualCustomer);
     }
   }
 }
