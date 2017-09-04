@@ -7,3 +7,5 @@ ExpectedObjects is a .Net testing library which implements the [Expected Object 
 * [Partial Comparisons](https://github.com/derekgreer/expectedObjects/wiki/Partial-Comparisons)
 * [Failure Output](https://github.com/derekgreer/expectedObjects/wiki/Failure-Output)
 * [Comparing Collections](https://github.com/derekgreer/expectedObjects/wiki/Collections)
+* [Custom Comparisons](https://github.com/derekgreer/expectedObjects/wiki/Custom-Comparisons)
+
