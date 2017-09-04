@@ -13,8 +13,15 @@ namespace ExpectedObjectExamples.Specs
         [Fact]
         public void ComparingEqualCollections_ShouldBeEqual()
         {
-            var expected = new TypeWithIEnumerable {Objects = new List<string> {"test2", "test1"}}.ToExpectedObject();
-            var actual = new TypeWithIEnumerable {Objects = new List<string> {"test1", "test2"}};
+            var expected = new TypeWithIEnumerable
+              {
+                Objects = new List<string> {"test2", "test1"}
+              }.ToExpectedObject();
+
+            var actual = new TypeWithIEnumerable 
+              {
+                Objects = new List<string> {"test1", "test2"}
+              };
 
             expected.ShouldEqual(actual);
         }
@@ -36,10 +43,16 @@ namespace ExpectedObjectExamples.Specs
     {
         [Fact]
         public void ComparingEqualCollections_ShouldBeEqual()
-        {
-            var expected = new TypeWithIEnumerable {Objects = new List<string> {"test2", "test1"}}
-              .ToExpectedObject(ctx => ctx.UseOrdinalComparision());
-            var actual = new TypeWithIEnumerable {Objects = new List<string> {"test1", "test2"}};
+        {      
+            var expected = new TypeWithIEnumerable
+              {
+                Objects = new List<string> {"test2", "test1"}
+              }.ToExpectedObject(ctx => ctx.UseOrdinalComparison());
+
+            var actual = new TypeWithIEnumerable 
+              {
+                Objects = new List<string> {"test1", "test2"}
+              };
 
             expected.ShouldEqual(actual);
         }
