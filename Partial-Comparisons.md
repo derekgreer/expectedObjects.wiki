@@ -12,7 +12,18 @@ namespace MyProject.Specs
     [Fact]
     public void ComparingEqualCustomers_ShouldBeEqual()
     {
-      // setup 
+      // establish context
+      var expectedCustomer = new
+      {
+        FirstName = "Silence",                                
+        Address = new
+        {                                                       
+          City = "Boston",
+          State = "MA",
+          PostalCode = "02114"
+        }                                            
+      }.ToExpectedObject();
+
       var actualCustomer = new Customer
       {
         FirstName = "Silence",
@@ -25,19 +36,7 @@ namespace MyProject.Specs
           State = "MA",
           PostalCode = "02114"
         }                                            
-      };      
-
-
-      var expectedCustomer = new
-      {
-        FirstName = "Silence",                                
-        Address = new
-        {                                                       
-          City = "Boston",
-          State = "MA",
-          PostalCode = "02114"
-        }                                            
-      }.ToExpectedObject();
+      };  
 
 
       // observation
