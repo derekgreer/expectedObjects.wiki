@@ -1,0 +1,1 @@
+The ExpectedObjects library was conceived in early 2011 as a way to facilitate use of the Expected Object pattern without the need to create custom objects for each test scenario. The library was published under the MIT open source license in June of 2011.
