@@ -1,6 +1,7 @@
 The following example demonstrates using ExpectedObjects to perform strongly-typed comparisons:
 
 ```C#
+using ExpectedObjects;
 using Xunit;
 
 namespace ExpectedObjectExamples.Specs
