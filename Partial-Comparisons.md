@@ -3,6 +3,7 @@ The ability to compare two instances of the same type without encumbering produc
 The following example shows how a subset of the expected values for a Customer object may be verified:
 
 ```C#
+using ExpectedObjects;
 using Xunit;
 
 namespace MyProject.Specs
