@@ -20,7 +20,6 @@ namespace ExpectedObjectExamples.Specs
                 Address = new Address
                 {
                     AddressLineOne = "The New-England Courant",
-                    AddressLineTwo = "3 Queen Street",
                     City = "Boston",
                     State = "MA",
                     PostalCode = "02114"
