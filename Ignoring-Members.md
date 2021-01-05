@@ -1,4 +1,4 @@
-ExpectedObjects provides two approaches to ignoring members when performing strongly-typed comparisons: an ```Ignore()``` method which accepts a member expression and an overload which accepts a relative or absolute member path.
+ExpectedObjects provides three approaches to ignoring members when performing strongly-typed comparisons: an ```Ignore()``` method which accepts a member expression, an ```IgnoreRelativePath()``` method, and an ```IgnoreAbsolutePath()``` method which accept relative and absolute member paths respectively.
 
 The following example demonstrates how to ignore a member by supplying a member expression:
 
@@ -49,7 +49,7 @@ namespace ExpectedObjectExamples.Specs
 }
 ```
 
-This same behavior can be achieved by specifying the member path as a string:
+This same behavior can be achieved by specifying the absolute member path as a string:
 
 
 ```C#
@@ -75,7 +75,7 @@ namespace ExpectedObjectExamples.Specs
                     State = "MA",
                     PostalCode = "02114"
                 }
-            }.ToExpectedObject(ctx => ctx.Ignore("Customer.Address.AddressLineTwo"));
+            }.ToExpectedObject(ctx => ctx.IgnoreAbsolutePath("Customer.Address.AddressLineTwo"));
 
             var actualCustomer = new Customer
             {
@@ -109,7 +109,7 @@ In cases where you want to ignore all properties with the name **Id**, you can p
                     PropertyOne = "Value1",
                     PropertyTwo = "Value2",
                 }
-            }.ToExpectedObject(ctx => ctx.Ignore("Id"));
+            }.ToExpectedObject(ctx => ctx.IgnoreRelativePath("Id"));
 ```
 
 Assuming AggregateRoot and ChildEntity both have Id members, the values for each member within the actual object will be ignored.
