@@ -5,7 +5,7 @@ There are a number of use cases for using the Expected Objects pattern (xUnit Te
 In cases where the default behavior of prioritizing object-defined equality isn't desired, ExpectedObjects provides a convenience method for ignoring object-defined equality and rather evaluating equality of each member:
 
 ```
-  var expected = new CustomResponseType { ... }.ToExpectedObjects(ctx => ctx.IgnoreEqualsOverride());
+  var expected = new CustomResponseType { ... }.ToExpectedObject(ctx => ctx.IgnoreEqualsOverride());
 ```
 
 It should be noted that this setting will bypass consideration of any overridden ```Object.Equals(object)``` method for the entire object graph.
