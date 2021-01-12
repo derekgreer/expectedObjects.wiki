@@ -11,4 +11,5 @@ ExpectedObjects is a .Net testing library which implements the [Expected Object 
 * [Comparing Collections](https://github.com/derekgreer/expectedObjects/wiki/Collections)
 * [Custom Comparisons](https://github.com/derekgreer/expectedObjects/wiki/Custom-Comparisons)
 * [Ignoring Members](https://github.com/derekgreer/expectedObjects/wiki/Ignoring-Members)
+* [Ignoring Object Equality](https://github.com/derekgreer/expectedObjects/wiki/Ignoring-Object-Equality)
 
